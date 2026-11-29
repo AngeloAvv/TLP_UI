@@ -32,7 +32,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   auto_route_generator:
-  bloc_test: ^10.0.0
+  bloc_test: ^10.0.1
   build_runner: ^2.4.6
   data_fixture_dart: ^3.0.0
   flutter_lints: ^6.0.0
