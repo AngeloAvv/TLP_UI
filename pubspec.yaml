@@ -24,7 +24,7 @@ dependencies:
   pine: ^1.0.4
   provider: ^6.1.6
   reactive_forms: ^18.0.0
-  talker: ^5.3.0
+  talker: ^5.4.1
   yaru: ^12.0.0
   material_ui: ^1.11.1
 

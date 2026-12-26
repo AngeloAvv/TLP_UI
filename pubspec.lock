@@ -1110,18 +1110,18 @@ packages:
     dependency: "direct main"
     description:
       name: talker
-      sha256: "749e3fe1a2605e7a62f00a014fdfa994a65dff74972f19d9424c01b5823108f3"
+      sha256: "19f56a70951971dae9ec1444577109cb5f9f4d11b6640dee1db65b0b6304b57e"
       url: "https://pub.dev"
     source: hosted
-    version: "5.3.0"
+    version: "5.4.2"
   talker_logger:
     dependency: transitive
     description:
       name: talker_logger
-      sha256: "1317a1358b41d20ccb0b87e26be3cf1bbb4d4d215d4cc22e2068599d9292fe67"
+      sha256: ef38d9f9e163963bece0015de8d575d8457cfd8cd38879227c8cc07ec0960acf
       url: "https://pub.dev"
     source: hosted
-    version: "5.3.0"
+    version: "5.4.2"
   term_glyph:
     dependency: transitive
     description:
